@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grate - Результаты поиска</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <h1>Grate</h1>
+                </a>
+                <div class="header-actions">
+                    <a href="index.html" class="btn btn-outline">
+                        <i class="fas fa-home"></i> Главная
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Строка поиска -->
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input" placeholder="Найти объявление...">
+                <button class="search-btn" onclick="performSearch()">
+                    <i class="fas fa-search"></i> Найти
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Результаты поиска -->
+    <main class="main-content">
+        <div class="container">
+            <h2 class="section-title" id="searchResultsTitle">Результаты поиска</h2>
+            <div id="searchResults" class="ads-grid">
+                <!-- Результаты поиска будут загружены через JavaScript -->
+            </div>
+            <div id="noResultsMessage" class="no-ads-message" style="display: none;">
+                <p>По вашему запросу ничего не найдено.</p>
+            </div>
+            <div id="loadingMessage" class="loading-message" style="display: none;">
+                <div class="spinner"></div>
+                <p>Поиск объявлений...</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="search-script.js"></script>
+</body>
+</html>

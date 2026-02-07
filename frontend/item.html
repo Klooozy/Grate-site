@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grate - Детали товара</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <h1>Grate</h1>
+                </a>
+                <div class="header-actions">
+                    <a href="index.html" class="btn btn-outline">
+                        <i class="fas fa-home"></i> Главная
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Строка поиска -->
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input" placeholder="Найти объявление...">
+                <button class="search-btn" onclick="performSearch()">
+                    <i class="fas fa-search"></i> Найти
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Контент товара -->
+    <main class="main-content">
+        <div class="container">
+            <div class="item-detail">
+                <div class="item-header">
+                    <h1 id="itemTitle" class="item-title">Загрузка...</h1>
+                    <div class="item-price" id="itemPrice"></div>
+                </div>
+                
+                <!-- Галерея изображений -->
+                <div class="item-gallery">
+                    <div class="main-image">
+                        <img id="mainImage" src="" alt="Основное фото">
+                    </div>
+                    <div class="thumbnail-container" id="thumbnails">
+                        <!-- Миниатюры будут загружены через JavaScript -->
+                    </div>
+                </div>
+                
+                <!-- Информация о товаре -->
+                <div class="item-info">
+                    <div class="info-section">
+                        <h3><i class="fas fa-info-circle"></i> О товаре:</h3>
+                        <p id="itemDescription">Загрузка...</p>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3><i class="fas fa-map-marker-alt"></i> Местоположение:</h3>
+                        <p id="itemLocation">Загрузка...</p>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3><i class="fas fa-layer-group"></i> Категория:</h3>
+                        <p id="itemCategory">Загрузка...</p>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3><i class="fas fa-user"></i> Контактная информация:</h3>
+                        <p id="itemContact">Загрузка...</p>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3><i class="fas fa-calendar"></i> Дата публикации:</h3>
+                        <p id="itemDate">Загрузка...</p>
+                    </div>
+                </div>
+                
+                <div class="item-actions">
+                    <button class="btn btn-outline" onclick="window.history.back()">
+                        <i class="fas fa-arrow-left"></i> Назад к объявлениям
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="item-script.js"></script>
+</body>
+</html>
